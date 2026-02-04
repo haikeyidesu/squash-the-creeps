@@ -16,12 +16,12 @@ The goal is to survive as long as possible and squash enemies to earn points.
 | **Move** | `W`, `A`, `S`, `D` or `Arrow Keys` |
 | **Jump** | `Spacebar` |
 
-## 🛠️ Built With
-- **Engine:** [Godot Engine 4.x](https://godotengine.org/)
+## Built With
+- **Engine:** [Godot Engine 4.5](https://godotengine.org/)
 - **Language:** GDScript
 - **Assets:** 3D models and art provided by the Godot tutorial resources.
 
-## 🚀 How to Run
+## How to Run the Game
 1. **Prerequisite:** Ensure you have Godot Engine (version 4.0 or later) installed.
 2. **Clone the repository:**
    ```bash
