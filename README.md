@@ -8,7 +8,7 @@ A simple 3D arcade game where you control a character to dodge and squash random
 The goal is to survive as long as possible and squash enemies to earn points.
 - **Dodge:** Avoid colliding with the enemies ("Creeps") moving across the screen.
 - **Squash:** Jump on top of enemies to defeat them and increase your score.
-- **Game Over:** The game ends if an enemy hits you from the side.
+- **Game Over:** The game ends if an enemy hits you from the side (or anywhere in your hitbox)
 
 ## Controls
 | Action | Keyboard Input |
