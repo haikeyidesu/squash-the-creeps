@@ -2,6 +2,8 @@
 
 A simple 3D arcade game where you control a character to dodge and squash randomly spawning enemies. This project was built following the official [**"Your first 3D game"**](https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html) tutorial from the Godot Engine documentation.
 
+<img width="360" height="270" alt="squash the creep game screenshot" src="https://github.com/user-attachments/assets/373f575f-4205-45a0-a922-b5e042c8c7e5" />
+
 ## Game Objective
 The goal is to survive as long as possible and squash enemies to earn points.
 - **Dodge:** Avoid colliding with the enemies ("Creeps") moving across the screen.
